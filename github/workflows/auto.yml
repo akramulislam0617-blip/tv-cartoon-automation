@@ -1,0 +1,11 @@
+name: TV CARTOON Automation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check automation
+        run: echo "TV CARTOON automation is ready!"
