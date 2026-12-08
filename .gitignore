@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+# Generated render intermediates
+video_assets/video_silent.mp4
+video_assets/music.wav
+video_assets/narration_full.mp3
+video_assets/narration_part1.mp3
+video_assets/narration_part2.mp3
+
+# Local packaging helper
+/octopus_facts_hindi_3d_cartoon_download.zip
